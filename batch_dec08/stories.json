@@ -1,0 +1,65 @@
+{
+ "s1210_sold-online": {
+  "photo": "/home/claude/avarose-media/tools/photos/p02.jpg",
+  "kicker": "quick question",
+  "title": "have you ever sold anything online?",
+  "body": "no wrong answer. i'm curious where you're starting from.",
+  "cta": "reply YES or NOT YET 🤍"
+ },
+ "s1211_why-i-started": {
+  "photo": "/home/claude/avarose-media/tools/photos/p06.jpg",
+  "kicker": "new reel",
+  "title": "why i started a faceless shop",
+  "body": "9 to 5, exhausted, and building something that's mine. full story on my reels.",
+  "cta": "reply IDEAS 🤍"
+ },
+ "s1212a_kit-1": {
+  "photo": "/home/claude/avarose-media/tools/photos/p08.jpg",
+  "kicker": "a question for you",
+  "title": "want a little shop, but not a product from scratch?",
+  "body": "",
+  "cta": "keep tapping →"
+ },
+ "s1212b_kit-2": {
+  "photo": "/home/claude/avarose-media/tools/photos/p08.jpg",
+  "kicker": "the copy, paste & profit kit",
+  "title": "a finished 46 page product",
+  "body": "rebrand it in canva, plus the steps to sell it as your own, at your own price. $37.",
+  "cta": "keep tapping →"
+ },
+ "s1212c_kit-3": {
+  "photo": "/home/claude/avarose-media/tools/photos/p08.jpg",
+  "kicker": "who it's for",
+  "title": "about 20 minutes a day, no face",
+  "body": "it's for you if you'd rather not be on camera. it's not for you if you want overnight money.",
+  "cta": "keep tapping →"
+ },
+ "s1212d_kit-4": {
+  "photo": "/home/claude/avarose-media/tools/photos/p08.jpg",
+  "kicker": "want the details?",
+  "title": "reply KIT",
+  "body": "and i'll send you everything that's inside. 14 day refund policy.",
+  "cta": "reply KIT 🤍"
+ },
+ "s1214_one-word": {
+  "photo": "/home/claude/avarose-media/tools/photos/p12.jpg",
+  "kicker": "tell me honestly",
+  "title": "what's stopping you from starting?",
+  "body": "reply with one word. i'll make a post answering the most common one.",
+  "cta": "reply with one word"
+ },
+ "s1215_first-week": {
+  "photo": "/home/claude/avarose-media/tools/photos/p07.jpg",
+  "kicker": "new carousel",
+  "title": "7 posts for your first week",
+  "body": "one a day, zero followers needed. it's on my grid now.",
+  "cta": "send it to a friend 🤍"
+ },
+ "s1216_safe": {
+  "photo": "/home/claude/avarose-media/tools/photos/p09.jpg",
+  "kicker": "new carousel",
+  "title": "6 questions to ask before you buy any kit",
+  "body": "the honest checklist i wish i'd had. reply SAFE if you've ever nearly bought something dodgy.",
+  "cta": "reply SAFE 🤍"
+ }
+}
