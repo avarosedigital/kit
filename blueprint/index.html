@@ -150,6 +150,7 @@ mark{background:linear-gradient(transparent 55%,#e5d5bf 55%);color:inherit;font-
 .sign{font-family:var(--script);font-size:52px;line-height:1;margin:18px 0 0;font-weight:400}
 .bl{display:grid;gap:10px;margin:0 0 6px}.bl div{display:grid;grid-template-columns:54px 1fr;gap:14px;align-items:center;background:#f7f1e4;border:1px solid var(--line);border-radius:10px;padding:10px 12px}
 .bl img{width:54px;border-radius:3px;box-shadow:0 4px 10px -6px rgba(0,0,0,.5)}.bl p{margin:0;line-height:1.35;font-size:16px}.bl b{display:block}.bl span{font-size:14px;color:var(--soft)}
+.lv{position:relative;max-width:900px;margin:18px auto 6px;border-radius:18px;overflow:hidden;box-shadow:0 24px 50px -20px rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.15)}.lvp{position:absolute;inset:0;width:100%;border:0;background:rgba(42,37,35,.28);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font:inherit}.lvi{width:86px;height:86px;border-radius:50%;background:linear-gradient(180deg,#cfa46a,#b8864a);color:#fff;font-size:34px;line-height:86px;padding-left:6px;box-shadow:0 14px 30px -10px rgba(0,0,0,.6)}.lvt{background:#fffdf8;color:#2a2523;border-radius:999px;padding:9px 20px;font:600 15px "Work Sans",sans-serif;letter-spacing:.04em}@media(max-width:600px){.lvi{width:60px;height:60px;line-height:60px;font-size:24px}.lvt{font-size:12px;padding:7px 14px}.lvp{gap:10px}}.lv video{display:block;width:100%;aspect-ratio:16/9;background:#f1e8d8}
 </style>
 </head>
 <body>
@@ -199,10 +200,9 @@ mark{background:linear-gradient(transparent 55%,#e5d5bf 55%);color:inherit;font-
   <div class="wrap">
     <h2 class="big">Curious what you're <span class="green">actually getting?</span></h2>
     <p class="center" style="font-family:var(--sub);font-style:italic">let me show you inside ↓</p>
-    <div class="peek">
-      <img src="img/pages/p1.jpg" alt="Page from the guide" loading="lazy"><img src="img/pages/p2.jpg" alt="Page from the guide" loading="lazy"><img src="img/pages/p3.jpg" alt="Page from the guide" loading="lazy"><img src="img/pages/p4.jpg" alt="Page from the guide" loading="lazy"><img src="img/pages/p5.jpg" alt="Page from the guide" loading="lazy"><img src="img/pages/p6.jpg" alt="Page from the guide" loading="lazy">
-    </div>
-    <p class="hint center">What you see here is exactly what you download.</p>
+    <div class="lv" id="lv"><video id="lvv" src="img/look-inside.mp4" poster="img/look-inside-poster.jpg" playsinline preload="metadata" aria-label="A look inside the guide and bonuses, with captions"></video><button class="lvp" id="lvp" type="button" aria-label="Play the look-inside video with sound"><span class="lvi">&#9654;</span><span class="lvt">Watch inside · 1 min · sound on</span></button></div>
+<script>(function(){var v=document.getElementById('lvv'),b=document.getElementById('lvp');b.addEventListener('click',function(){b.style.display='none';v.controls=true;v.muted=false;v.play();});v.addEventListener('ended',function(){v.controls=false;b.style.display='';v.load();});})();</script>
+    <p class="hint center">The guide, pages and bonuses shown are exactly what you get.</p>
     <div class="center"><a class="btn" href="#buy" data-buy>Get instant access · $37</a></div>
   </div>
 </section>
