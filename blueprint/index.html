@@ -5,132 +5,149 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Faceless Income Blueprint | Build a faceless income from your phone</title>
 <meta name="description" content="A beginner-friendly, step-by-step guide to building a faceless Instagram page that sells a digital product. Resale rights included. $37, instant download.">
-<meta name="theme-color" content="#F7F5F0">
+<meta name="theme-color" content="#f0ebe0">
 <meta property="og:title" content="The Faceless Income Blueprint">
 <meta property="og:description" content="Build a faceless income from your phone, without showing your face or creating a product from scratch. Resale rights included.">
 <meta property="og:image" content="img/mockup.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,700;1,900&family=Open+Sans:wght@400;600;700;800&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Work+Sans:wght@400;500;600;700&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
 <style>
-:root{--cream:#F7F5F0;--white:#fff;--ink:#1d1d1b;--soft:#55534e;--sage:#6F8F6F;--sage-d:#5a775a;--gold:#B9965A;--red:#c0392b;--line:#e4e0d6;
---serif:"Merriweather",Georgia,serif;--sans:"Open Sans",system-ui,sans-serif;--script:"Mrs Saint Delafield",cursive}
+:root{--cream:#f0ebe0;--white:#fefefb;--ink:#2a2523;--soft:#6b625d;--sage:#a5733f;--sage-d:#7f5530;--gold:#c29152;--red:#91574d;--line:#e3dccd;--olive:#3b2a22;
+--serif:"Cormorant Garamond",Georgia,serif;--sub:"Libre Baskerville",Georgia,serif;--sans:"Work Sans",system-ui,sans-serif;--script:"Mrs Saint Delafield",cursive}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--ink);font:400 18px/1.6 var(--sans)}
+body{margin:0;background:var(--cream);color:var(--soft);font:400 18px/1.7 var(--sans)}
+b,strong{color:var(--ink)}
+.green{font-style:italic}
 img{max-width:100%;display:block;height:auto}
-h1,h2,h3{font-family:var(--serif);font-style:italic;font-weight:900;line-height:1.35;margin:0 0 .6em;text-wrap:balance}
+h1,h2,h3{font-family:var(--serif);font-style:italic;font-weight:500;line-height:1.2;color:var(--ink);letter-spacing:-.005em;margin:0 0 .6em;text-wrap:balance}
 p{margin:0 0 1em}
 .wrap{max-width:1100px;margin:0 auto;padding:0 22px}
 .narrow{max-width:760px;margin:0 auto}
 .center{text-align:center}
 .green{color:var(--sage)}
-.bar{background:#111;color:#fff;text-align:center;font:800 15px/1 var(--sans);letter-spacing:.04em;padding:14px 10px}
+.bar{background:#380a0c;color:#f5eeda;text-align:center;font:600 13px/1.4 var(--sans);letter-spacing:.12em;padding:14px 10px}
 .bar span{color:var(--gold)}
 section{padding:64px 0}
 .white{background:var(--white)}
-.hero h1{font-size:clamp(26px,4vw,40px);text-align:center;max-width:900px;margin:0 auto .5em}
+.hero h1{font-size:clamp(32px,5vw,50px);text-align:center;max-width:900px;margin:0 auto .5em}
 .hero .sub{text-align:center;font-size:clamp(19px,2.4vw,24px);margin-bottom:6px}
-.hero .sub b{font-family:var(--serif);font-style:italic}
+.hero .sub b{font-family:var(--sub);font-style:italic;font-weight:400}
 .hero .how{text-align:center;font-size:22px;margin:22px 0 34px}
 .hero-grid>*{min-width:0}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;align-items:start}
 @media(min-width:900px){.hero-grid{grid-template-columns:1.05fr 1fr}}
-.photo{border:2px solid var(--sage);padding:10px;background:#fff;order:2}
+.photo{border:1px solid var(--line);padding:10px;background:var(--white);order:2}
 @media(min-width:900px){.photo{order:0}}
-.card{border:2px solid var(--sage);border-radius:12px;background:#fff;padding:26px 26px 22px;text-align:left}
-.price{font-family:var(--serif);font-weight:700;font-size:clamp(30px,4vw,40px);color:var(--sage);text-align:center;margin:10px 0 4px}
+.card{border:1px solid var(--line);border-radius:12px;background:var(--white);padding:26px 26px 22px;text-align:left}
+.price{font-family:var(--serif);font-weight:600;font-size:clamp(30px,4vw,40px);color:var(--sage);text-align:center;margin:10px 0 4px}
 .price s{color:var(--red);margin-right:10px}
 .save{color:var(--gold);font-weight:800;text-align:center;font-size:19px;margin-bottom:16px}
-.btn{display:block;width:max-content;max-width:100%;margin:22px auto 14px;background:var(--sage);color:#fff;text-decoration:none;font:800 19px/1 var(--sans);text-transform:uppercase;letter-spacing:.02em;padding:20px 34px;border-radius:8px;box-shadow:0 6px 0 var(--sage-d);transition:transform .15s}
+.btn{display:block;width:max-content;max-width:100%;margin:22px auto 14px;background:linear-gradient(180deg,#cfa46a,#b8864a);color:#fff;text-decoration:none;font:600 17px/1.2 var(--sans);text-transform:uppercase;letter-spacing:.08em;padding:20px 36px;border-radius:999px;box-shadow:0 10px 22px -10px rgba(120,80,30,.7);text-align:center;transition:transform .15s}
 .btn:hover{transform:translateY(-2px)}
 .once{text-align:center;font-weight:800;font-size:15px;line-height:1.5;letter-spacing:.02em}
-.stars{color:#E8A33D;text-align:center;font-size:18px;letter-spacing:2px}
-.big{font-size:clamp(26px,4vw,42px);text-align:center}
+.stars{color:var(--gold);text-align:center;font-size:18px;letter-spacing:2px}
+.big{font-size:clamp(30px,4.6vw,48px);text-align:center}
 .story p{font-size:19px}
-.story .em{font-family:var(--serif);font-style:italic;font-weight:700;font-size:22px}
+.story .em{font-family:var(--sub);font-style:italic;font-weight:400;font-size:21px;color:var(--ink)}
 .disc{font-size:13px;color:var(--soft);font-style:italic}
 .hey{display:grid;grid-template-columns:1fr;gap:34px;align-items:center}
 @media(min-width:860px){.hey{grid-template-columns:.9fr 1.1fr}}
 .script{font-family:var(--script);font-size:72px;line-height:1;margin:0 0 14px;font-style:normal;font-weight:400}
-.polaroid{background:#fff;padding:14px 14px 50px;box-shadow:0 14px 30px -12px rgba(0,0,0,.35);transform:rotate(-4deg);max-width:380px;margin:0 auto}
+.polaroid{background:var(--white);padding:14px 14px 50px;box-shadow:0 14px 30px -12px rgba(0,0,0,.35);transform:rotate(-4deg);max-width:380px;margin:0 auto}
 .steps{display:grid;gap:18px;max-width:820px;margin:0 auto}
-.step{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px 24px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start}
-.step b.n{font-family:var(--serif);font-style:italic;font-size:15px;color:#fff;background:var(--sage);border-radius:999px;padding:8px 14px;white-space:nowrap}
+.step{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:22px 24px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start}
+.step b.n{font-family:var(--sans);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:13px;color:#fff;background:var(--sage);border-radius:999px;padding:8px 14px;white-space:nowrap}
 .checks{list-style:none;padding:0;margin:0 auto;max-width:760px}
 .checks li{position:relative;padding:14px 0 14px 44px;border-bottom:1px solid var(--line);font-size:19px}
 .checks li::before{content:"✓";position:absolute;left:0;top:12px;width:30px;height:30px;border-radius:50%;background:var(--sage);color:#fff;text-align:center;line-height:30px;font-weight:800}
-.get{max-width:760px;margin:0 auto;background:#fff;border:2px solid var(--sage);border-radius:12px;padding:30px}
+.get{max-width:760px;margin:0 auto;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:30px}
 .get ul{list-style:none;padding:0}.get li{margin:.45em 0;font-size:19px}
 .addon{background:#fbf6ea;border:1px dashed var(--gold);border-radius:10px;padding:16px 18px;margin-top:18px;font-size:16px}
-details{background:#fff;border:1px solid var(--line);border-radius:10px;margin:0 0 12px;padding:0 20px}
+details{background:var(--white);border:1px solid var(--line);border-radius:10px;margin:0 0 12px;padding:0 20px}
 summary{cursor:pointer;font-weight:700;padding:18px 0;list-style:none;position:relative;padding-right:30px}
 summary::after{content:"+";position:absolute;right:0;top:14px;font-size:24px;color:var(--sage)}
 details[open] summary::after{content:"–"}
 details p{padding-bottom:6px}
-.final{background:#111;color:#fff}
+.final{background:#3b2a22;color:#eadfd2}
+.final h2{color:#fbf8f2}
+.dark{background:#3b2a22;color:#eadfd2}.dark h2{color:#fbf8f2}.dark .hint{color:#cdbfae}.dark .green{color:#d9b98a}
+.pricetag{display:table;margin:6px auto 18px;background:#f5eeda;border:1px solid var(--line);border-radius:8px;padding:6px 18px;font:italic 500 34px var(--serif);color:var(--ink)}.pricetag s{font:400 16px var(--sans);color:var(--soft);margin-right:10px;font-style:normal}
+.hero .card{max-width:560px;margin:0 auto}
+.final b{color:#fff}
+.final .order b,.final .order{color:var(--ink)}.final .order .bump b{color:var(--ink)}
 .final h2{color:#fff}
-.final .btn{box-shadow:0 6px 0 #3e533e}
+
 .ticks{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;font-weight:700;margin-top:10px}
 footer{padding:30px 0 40px;text-align:center;font-size:13px;color:var(--soft)}
 footer a{color:var(--soft)}
-.sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(17,17,17,.96);padding:10px 14px;display:flex;justify-content:center;z-index:9;transform:translateY(110%);transition:transform .25s}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(59,42,34,.97);padding:10px 14px;display:flex;justify-content:center;z-index:9;transform:translateY(110%);transition:transform .25s}
 .sticky.on{transform:none}
 .sticky .btn{margin:0;padding:15px 26px;font-size:16px;box-shadow:none}
 @media(max-width:600px){body{font-size:17px}section{padding:48px 0}.script{font-size:58px}}
 .vid{position:relative;padding:0;border:0;background:none}
-.vid video{width:100%;display:block;aspect-ratio:9/14;object-fit:cover;border:2px solid var(--sage);padding:10px;background:#fff}
-.ov{position:absolute;left:0;right:0;bottom:12%;text-align:center;color:#fff;font:italic 700 clamp(22px,3vw,30px)/1.2 var(--serif);text-shadow:0 2px 12px rgba(0,0,0,.6);margin:0}
-mark{background:linear-gradient(transparent 55%,#dfe8d9 55%);color:inherit;font-weight:700}
+.vid video{width:100%;display:block;aspect-ratio:9/14;object-fit:cover;border:1px solid var(--line);padding:10px;background:#fff}
+.ov{position:absolute;left:0;right:0;bottom:12%;text-align:center;color:#fff;font:italic 600 clamp(24px,3.2vw,34px)/1.2 var(--serif);text-shadow:0 2px 12px rgba(0,0,0,.6);margin:0}
+mark{background:linear-gradient(transparent 55%,#e5d5bf 55%);color:inherit;font-weight:700}
 .peek{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 16px}
 .peek img{flex:0 0 auto;width:min(260px,62vw);scroll-snap-align:start;box-shadow:0 10px 24px -12px rgba(0,0,0,.35);border-radius:4px;background:#fff}
 .hint{font-size:14px;color:var(--soft)}
-.chap{max-width:760px;margin:34px auto 0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px 28px}
+.chap{max-width:760px;margin:34px auto 0;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:24px 28px}
 .ch{margin:0;padding-left:0;list-style:none;columns:2 260px;column-gap:34px}
 .ch li{padding:6px 0;break-inside:avoid;font-size:17px}
 .item{display:grid;grid-template-columns:70px 1fr;gap:16px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
 .item img{width:70px;box-shadow:0 6px 14px -8px rgba(0,0,0,.5)}
-.badge{width:70px;height:70px;border-radius:50%;background:var(--sage);color:#fff;display:grid;place-items:center;font:900 20px var(--serif)}
-.order{background:#fff;color:var(--ink);border-radius:14px;padding:24px;text-align:left;margin-top:14px}
-.order .step{font-weight:800;letter-spacing:.04em;font-size:14px;color:var(--sage);margin-bottom:10px}
+.badge{width:70px;height:70px;border-radius:50%;background:var(--sage);color:#fff;display:grid;place-items:center;font:600 22px var(--serif)}
+.order{background:var(--white);color:var(--ink);border-radius:14px;padding:24px;text-align:left;margin-top:14px}
+.order .step{display:block;background:none;border:0;padding:0;font-weight:800;letter-spacing:.04em;font-size:14px;color:var(--sage);margin-bottom:10px}
 .order .row{display:grid;grid-template-columns:54px 1fr auto;gap:14px;align-items:center;padding:10px 0}
 .order .row img{width:54px}
 .order .row span{font-size:14px;color:var(--soft)}
 .amt{font-family:var(--serif);font-size:20px;white-space:nowrap}.amt s{color:var(--red);font-size:15px;margin-right:4px}
 .bump{border:2px dashed var(--gold);background:#fffaf0;border-radius:10px;padding:14px 16px;margin:12px 0 4px}
-.rec{background:#E8A33D;color:#111;font-weight:800;font-size:13px;letter-spacing:.03em;text-transform:uppercase;padding:8px 10px;border-radius:6px;margin:0 0 6px;text-align:center}
+.rec{background:var(--gold);color:#fff;font-weight:800;font-size:13px;letter-spacing:.03em;text-transform:uppercase;padding:8px 10px;border-radius:6px;margin:0 0 6px;text-align:center}
 .tiny{font-size:13px;color:var(--soft);text-align:center;margin:6px 0 0}
 @media(max-width:600px){.order{padding:18px}.order .row{grid-template-columns:44px 1fr;}.order .row .amt{grid-column:2}}
 .relate{padding-top:56px}
-.results{background:#fff;border:2px solid var(--sage);border-radius:14px;padding:26px 24px;margin:30px 0 0;box-shadow:0 8px 24px rgba(0,0,0,.06)}
-.results h3{font-family:var(--serif);font-size:26px;text-align:center;margin:0 0 14px}
+.results{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:26px 24px;margin:30px 0 0;box-shadow:0 8px 24px rgba(0,0,0,.06)}
+.results h3{font-family:var(--serif);font-size:30px;text-align:center;margin:0 0 14px}
 .results ul{list-style:none;padding:0;margin:0}
 .results li{position:relative;padding:11px 0 11px 40px;border-bottom:1px solid var(--line)}
 .results li:last-child{border:0}
 .results li:before{content:"✓";position:absolute;left:2px;top:11px;width:26px;height:26px;border-radius:50%;background:var(--sage);color:#fff;font:800 14px/26px var(--sans);text-align:center}
 .pains{list-style:none;padding:0;margin:26px 0}
 .pains li{position:relative;padding:14px 0 14px 44px;border-bottom:1px solid var(--line)}
-.pains li:before{content:"✕";position:absolute;left:4px;top:14px;width:26px;height:26px;border-radius:50%;background:#f3e3df;color:var(--red);font:800 13px/26px var(--sans);text-align:center}
-.shift{font-family:var(--serif);font-style:italic;font-size:21px;line-height:1.55;text-align:center;margin-top:30px}
+.pains li:before{content:"✕";position:absolute;left:4px;top:14px;width:26px;height:26px;border-radius:50%;background:#efe0da;color:var(--red);font:800 13px/26px var(--sans);text-align:center}
+.shift{font-family:var(--sub);font-style:italic;font-size:19px;color:var(--ink);line-height:1.55;text-align:center;margin-top:30px}
 .objs{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-top:10px}
-.obj{background:#fff;border:1px solid var(--line);border-left:5px solid var(--sage);border-radius:12px;padding:22px 24px}
-.obj h3{font-size:21px;color:var(--sage);margin-bottom:.4em}
+.obj{background:var(--white);border:1px solid var(--line);border-left:5px solid var(--sage);border-radius:12px;padding:22px 24px}
+.obj h3{font-size:24px;font-style:italic;color:var(--sage);margin-bottom:.4em}
 .obj p{margin:0}
 .trust{font-size:13px;color:var(--soft);text-align:center;margin:8px 0 0}
 .week{display:grid;gap:12px;margin:24px 0 10px}
-.week div{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px}
-.week b{font:italic 900 18px var(--serif);color:var(--sage)}
+.week div{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:center;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.week b{font:italic 600 22px var(--serif);color:var(--sage)}
 .week p{margin:0}
 .paths{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));margin-top:16px}
 .path{border-radius:14px;padding:22px 24px}
 .path h3{font-size:21px}
 .path ul{list-style:none;padding:0;margin:0}
 .path li{padding:8px 0 8px 30px;position:relative}
-.path.bad{background:#f6ecea}.path.bad li:before{content:"✕";position:absolute;left:2px;color:var(--red);font-weight:800}
-.path.good{background:#eaf0e8;border:2px solid var(--sage)}.path.good li:before{content:"✔";position:absolute;left:2px;color:var(--sage);font-weight:800}
-.eyebrow{display:table;margin-left:auto!important;margin-right:auto!important;text-align:center;background:#fff;border:1px solid var(--sage);color:var(--sage);border-radius:999px;padding:6px 16px;font:700 14px/1.4 var(--sans);margin:0 0 14px}
+.path.bad{background:#f3e8e3}.path.bad li:before{content:"✕";position:absolute;left:2px;color:var(--red);font-weight:800}
+.path.good{background:#f5ead9;border:1px solid var(--line)}.path.good li:before{content:"✔";position:absolute;left:2px;color:var(--sage);font-weight:800}
+.eyebrow{display:table;margin-left:auto!important;margin-right:auto!important;text-align:center;background:var(--white);border:1px solid var(--sage);color:var(--sage);border-radius:999px;padding:6px 16px;font:700 14px/1.4 var(--sans);margin:0 0 14px}
 .ps{text-align:left;border-top:1px dashed rgba(255,255,255,.3);margin-top:34px;padding-top:22px}
 
+.proof{max-width:720px;margin:0 auto;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:0 10px 26px -14px rgba(0,0,0,.3)}
+.proof img{border-radius:8px;border:1px solid var(--line)}
+.cap{font-family:var(--sub);font-style:italic;font-weight:400;font-size:17px;color:var(--ink);text-align:center;margin:14px 0 4px}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:620px;margin:22px auto 6px;text-align:center}
+.nums div{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:14px 8px}
+.nums b{display:block;font:italic 600 32px var(--serif);color:var(--sage)}
+.nums span{font-size:14px;color:var(--soft)}
+.paths.two .path.bad li:before{content:"✕"}
+.sign{font-family:var(--script);font-size:52px;line-height:1;margin:18px 0 0;font-weight:400}
 </style>
 </head>
 <body>
@@ -142,22 +159,31 @@ mark{background:linear-gradient(transparent 55%,#dfe8d9 55%);color:inherit;font-
     <p class="eyebrow">You asked for the steps I'm following 👇🏼 Here they are</p>
     <h1>Build a faceless income from your phone, <span class="green">without showing your face or creating a product from scratch</span></h1>
     <p class="sub">For the 9-5 girl who's tired of living for the weekend. This is the <b>exact guide I'm following</b> to replace my 9-5.</p>
-    <p class="how">Here's exactly how this works 👇🏼</p>
-    <div class="hero-grid">
-      <div class="photo vid"><video src="img/hero.mp4" poster="img/ava.jpg" autoplay muted loop playsinline aria-label="Ava walking through autumn trees"></video><p class="ov">day 1 of replacing my 9-5 <span>♡</span></p></div>
+    
+    <p class="center" style="letter-spacing:.14em;font-size:14px;font-weight:600;color:var(--ink);margin:18px 0 0">THE GUIDE + RESALE RIGHTS + FREE BONUS</p>
+    <p class="pricetag">Only $37</p>
+    <div>
       <div class="card">
         <img src="img/mockup.jpg" alt="The Faceless Income Blueprint on a tablet and two phones" width="1400" height="1000">
-        <p class="price">Just $37</p>
-        <p class="save">One-time payment. Resale rights + bonus included.</p>
         <p><b>The Faceless Income Blueprint</b> is my beginner-friendly, step-by-step PDF guide that shows you how to build a faceless Instagram page and turn it into a way to earn from your phone by selling a digital product, even if you have zero followers, no experience and no idea where to start.</p>
         <p><b>And the best part?</b> You don't have to create your own product to get started.</p>
         <p>This guide comes with <b>100% resell rights</b>, which means you can rebrand it and sell it as your own!</p>
         <p>🎁 <b>Plus a free bonus:</b> 30 ready-to-post carousel templates, so you know exactly what to post from day one.</p>
-        <a class="btn" href="#buy" data-buy>Yes! I want the Blueprint</a>
+        <a class="btn" href="#buy" data-buy>Yes! I want the Blueprint · $37</a>
         <p class="once">ONE TIME PAYMENT.<br>INSTANT DOWNLOAD. LIFETIME ACCESS.</p>
         <p class="trust">🔒 Secure checkout · 📱 Works on any phone · ✉️ Sent straight to your email</p>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="white" style="padding:52px 0">
+  <div class="wrap">
+    <p class="eyebrow">Real numbers, not borrowed screenshots</p>
+    <h2 class="big">Day 8 of my new page: <span class="green">my first sale 🥹</span></h2>
+    <div class="proof"><img src="img/first-sale.jpg" alt="My Payhip dashboard showing $48.02 in sales, 1 customer and 2 orders" width="1015" height="680" loading="lazy">
+      <p class="cap">One customer, $48.02, on a brand new page with 104 followers</p></div>
+    <p class="disc center" style="margin-top:12px">My own store dashboard. Gross sales, not profit, and not a promise of what you'll make. Results vary.</p>
   </div>
 </section>
 
@@ -183,7 +209,7 @@ mark{background:linear-gradient(transparent 55%,#dfe8d9 55%);color:inherit;font-
         <li><b>Full resale rights</b>: sell it as your own, no splitting profits with anyone</li>
         <li>A clear plan to <b>start working towards replacing your 9-5</b>, without showing your face</li>
       </ul>
-      <a class="btn" href="#get" data-buy>Yes! I want this</a>
+      <a class="btn" href="#get" data-buy>Get my ready-to-sell guide · $37</a>
     </div>
   </div>
 </section>
@@ -199,9 +225,21 @@ mark{background:linear-gradient(transparent 55%,#dfe8d9 55%);color:inherit;font-
     <p>So I picked a system, set up a faceless page and gave myself one goal: <mark>build an income that can replace my 9-5.</mark></p>
     <p>I'm not going to pretend I've already made it. I'm at the start, and I'm <b>documenting every single step</b> on Instagram, the good weeks and the slow ones.</p>
     <p>The system I'm following is this guide. And because it comes with resale rights, you can follow it <b>and</b> sell it too.</p>
-    <a class="btn" href="#buy" data-buy>Get instant access</a>
+    <a class="btn" href="#buy" data-buy>Get instant access · $37</a>
     <p class="once">+ FULL RESALE LICENSE</p>
     <p class="disc">Disclaimer: I'm sharing my own journey, not promising results. Individual results are not guaranteed and will vary based on many factors, such as your own effort and consistency.</p>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <h2 class="big">Curious what you're <span class="green">actually getting?</span></h2>
+    <p class="center" style="font-family:var(--sub);font-style:italic">let me show you inside ↓</p>
+    <div class="peek">
+      <img src="img/pages/p1.jpg" alt="Page from the guide" loading="lazy"><img src="img/pages/p2.jpg" alt="Page from the guide" loading="lazy"><img src="img/pages/p3.jpg" alt="Page from the guide" loading="lazy"><img src="img/pages/p4.jpg" alt="Page from the guide" loading="lazy"><img src="img/pages/p5.jpg" alt="Page from the guide" loading="lazy"><img src="img/pages/p6.jpg" alt="Page from the guide" loading="lazy">
+    </div>
+    <p class="hint center">What you see here is exactly what you download.</p>
+    <div class="center"><a class="btn" href="#buy" data-buy>Get instant access · $37</a></div>
   </div>
 </section>
 
@@ -211,9 +249,12 @@ mark{background:linear-gradient(transparent 55%,#dfe8d9 55%);color:inherit;font-
     <div>
       <p class="script">Hey, I'm Ava</p>
       <p>I'm a 9-5 girl building a faceless income from my phone, a little every day, with the goal of replacing my paycheck.</p>
+      <p>This isn't my first try. I've been doing digital marketing on and off since 2019, and I've failed more times than I can count. <b>This is my third faceless page.</b> I made every beginner mistake on the first two, including getting accounts suspended for doing too much, too fast.</p>
+      <p>Over the years my best month was $15k in revenue. That taught me what works, and this time I'm doing it the simple way, from scratch, in public.</p>
       <p>I don't show my face. I don't dance on camera. I didn't create a product from scratch.</p>
       <p>I'm following a simple system: one faceless page, one product with resale rights, and an automation that sends my link when people comment.</p>
       <p><b>The Faceless Income Blueprint is that system</b>, written out step by step, so you can follow it too.</p>
+      <p class="disc">My past results came from years of trial and error and are not typical. They're not a promise of what you'll earn.</p>
     </div>
   </div>
 </section>
@@ -228,7 +269,7 @@ mark{background:linear-gradient(transparent 55%,#dfe8d9 55%);color:inherit;font-
       <div class="step"><b class="n">Step 4</b><p>Post short 5–7 second reels or text posts that bring free traffic to your link. No need to show your face.</p></div>
       <div class="step"><b class="n">Step 5</b><p>Start selling! Once everything is set up, your content keeps working in the background, helping you reach new people even when you're not online.</p></div>
     </div>
-    <div class="center"><a class="btn" href="#buy" data-buy>Get instant access</a></div>
+    <div class="center"><a class="btn" href="#buy" data-buy>Get instant access · $37</a></div>
   </div>
 </section>
 
@@ -259,7 +300,7 @@ mark{background:linear-gradient(transparent 55%,#dfe8d9 55%);color:inherit;font-
       <li><b>Chapter 11:</b> How to Resell This PDF</li>
       </ol>
     </div>
-    <div class="center"><a class="btn" href="#buy" data-buy>Get instant access</a></div>
+    <div class="center"><a class="btn" href="#buy" data-buy>Get instant access · $37</a></div>
   </div>
 </section>
 
@@ -272,6 +313,12 @@ mark{background:linear-gradient(transparent 55%,#dfe8d9 55%);color:inherit;font-
       <li>You don't want to spend months creating a product from scratch before you begin</li>
       <li>You want something you can learn from AND use to start selling right away</li>
       <li>You're working a 9-5 and want to build something that could replace it</li>
+    </ul>
+    <h2 class="big" style="margin-top:40px">It's <span style="color:var(--red)">not</span> for you if:</h2>
+    <ul class="pains narrow">
+      <li>You want to get rich overnight without putting in any work</li>
+      <li>You want loud, hustle-all-night coaching</li>
+      <li>You're not willing to post consistently for a few weeks</li>
     </ul>
   </div>
 </section>
@@ -286,7 +333,7 @@ mark{background:linear-gradient(transparent 55%,#dfe8d9 55%);color:inherit;font-
       <div class="obj"><h3>"I've tried things before."</h3><p>This isn't an MLM, there's no stock to buy, no one to recruit and no monthly fee. It's a one-time $37, and you get a ready-made product with resale rights, so you're not starting from a blank page.</p></div>
       <div class="obj"><h3>"Does it actually work?"</h3><p>Selling digital products through faceless pages is a real business model, and it's the exact one I'm following. I won't promise you results, because they depend on you. Instead, I'm showing my real progress on Instagram, so you can watch it play out.</p></div>
     </div>
-    <div class="center"><a class="btn" href="#buy" data-buy>Yes, I want to start</a></div>
+    <div class="center"><a class="btn" href="#buy" data-buy>Yes, I want to start · $37</a></div>
   </div>
 </section>
 
@@ -315,7 +362,7 @@ mark{background:linear-gradient(transparent 55%,#dfe8d9 55%);color:inherit;font-
       <div class="item"><span class="badge">🎁</span><div><b>BONUS: 30 Ready-to-Post Carousels</b><br>Editable Canva carousels with hooks and comment-keyword CTAs, so you never stare at a blank screen. Only available with the Blueprint.</div></div>
       <div class="item"><span class="badge">∞</span><div><b>Lifetime access</b><br>One-time payment, no monthly fees</div></div>
       <p class="price">All of this for just $37</p>
-      <a class="btn" href="#buy" data-buy>Yes! I'm ready to start</a>
+      <a class="btn" href="#buy" data-buy>Yes! I'm ready to start · $37</a>
       <p class="once">ONE TIME PAYMENT. INSTANT DOWNLOAD. LIFETIME ACCESS.</p>
     </div>
   </div>
@@ -331,7 +378,7 @@ mark{background:linear-gradient(transparent 55%,#dfe8d9 55%);color:inherit;font-
         <ul><li>A clear, step-by-step plan from day one</li><li>A faceless page that doesn't need your face or your life online</li><li>A ready-made product with resale rights, so you have something to sell</li><li>Building something of your own, a little every day</li></ul></div>
     </div>
     <p class="center" style="margin-top:22px"><b>All for a one-time $37</b>, about the cost of one takeaway dinner.</p>
-    <div class="center"><a class="btn" href="#buy" data-buy>I'm ready to start</a></div>
+    <div class="center"><a class="btn" href="#buy" data-buy>I'm ready to start · $37</a></div>
   </div>
 </section>
 
@@ -339,6 +386,7 @@ mark{background:linear-gradient(transparent 55%,#dfe8d9 55%);color:inherit;font-
   <div class="wrap narrow center">
     <h2 class="big">No fake reviews. <span class="green">Just my real journey.</span></h2>
     <p>I'm at the beginning, so instead of borrowed screenshots, I'm sharing my real progress as it happens: what I post, what works, what doesn't and the real numbers.</p>
+    <div class="nums"><div><b>Day 8</b><span>of my new page</span></div><div><b>104</b><span>followers</span></div><div><b>1st</b><span>sale 🥹</span></div></div>
     <p>You can follow along on Instagram at <b>@thefacelessincomeblueprint</b>.</p>
   </div>
 </section>
@@ -347,6 +395,9 @@ mark{background:linear-gradient(transparent 55%,#dfe8d9 55%);color:inherit;font-
   <div class="wrap narrow">
     <h2 class="big">Still wondering if this is for you?</h2>
     <p class="center" style="font-weight:700;margin-bottom:26px">Frequently Asked Questions</p>
+    <details><summary>What do resell rights mean?</summary><p>It means once you buy the guide, you're allowed to put your own name and cover on it and sell it as your own product. You keep 100% of every sale, with no royalties and no one to split profits with.</p></details>
+    <details><summary>Won't everyone be selling the same product?</summary><p>Your page, your niche, your content and your branding are what make people buy from you. Most buyers find you through your posts, not by comparing products. And the guide also shows you how to sell any digital product, so you can add your own later.</p></details>
+    <details><summary>Why pay when there's free info out there?</summary><p>The free info is scattered, and you still have nothing to sell at the end of it. This puts every step in order and gives you a finished product with resale rights, so you can start tonight instead of researching for another year.</p></details>
     <details><summary>Do I need followers?</summary><p>Nope! You can start from zero, just like I did. The guide shows you how to grow your audience even if you've never posted online before.</p></details>
     <details><summary>How much time do I need?</summary><p>It's designed to fit around a full-time job. Most of the work is the one-time setup. After that it's short, simple posts you can batch ahead, and the automation sends your link when people comment.</p></details>
     <details><summary>What do I need to get started?</summary><p>Just your phone, an Instagram account and a way to accept payments. No camera, no website and no paid ads.</p></details>
@@ -386,12 +437,14 @@ mark{background:linear-gradient(transparent 55%,#dfe8d9 55%);color:inherit;font-
         <p class="tiny">Tick "Add to cart" on the next step to add it. This price is only offered with this order.</p>
       </div>
       <a class="btn" href="https://payhip.com/buy?link=5xv03" data-buy>Yes! Go to step #2 →</a>
-      <p class="tiny">🔒 Secure checkout by Payhip · Card, Apple Pay, Google Pay or PayPal</p>
+      <p class="tiny">🔒 Secure checkout by Payhip</p>
     </div>
     <div class="ps">
       <p><b>P.S.</b> If you've read this far, part of you already knows you want more than the 9-5. You don't need followers, a camera or a product idea. You just need a clear place to start, and that's exactly what this is.</p>
       <p><b>P.P.S.</b> It's a one-time $37 with instant access. Download it tonight, read Chapter 1 on your lunch break tomorrow, and you could have your page set up by the weekend.</p>
       <a class="btn" href="#buy" data-buy>Yes! I want the Blueprint · $37</a>
+      <p style="margin:18px 0 0">Rooting for you,</p>
+      <p class="sign">xx Ava</p>
     </div>
   </div>
 </section>
