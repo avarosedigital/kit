@@ -93,6 +93,12 @@ footer a{color:var(--soft)}
 .sticky{background:#fffdf8;border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.25);justify-content:space-between;align-items:center;gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom))}.sticky .tot{font:500 13px var(--sans);color:var(--soft);line-height:1.1}.sticky .tot b{display:block;font:600 24px var(--sans);color:var(--ink)}.sticky .btn{letter-spacing:.03em;text-transform:none;font-size:16px;padding:14px 24px}
 @media(min-width:700px){.sticky{justify-content:center;gap:40px}}
 body{padding-bottom:84px}
+.bar s{opacity:.75}
+.burst span{display:flex;flex-direction:column;align-items:center;line-height:.9}.burst s{font:500 15px var(--sans);font-style:normal;opacity:.85;margin-bottom:2px}
+.get .item{position:relative;grid-template-columns:54px 1fr auto;gap:12px;font-size:15px;line-height:1.45}.get .item img{width:54px}.get .item .badge{width:54px;height:54px}.val{margin-left:auto;align-self:center;font:600 18px var(--sans);color:var(--ink);white-space:nowrap;padding-left:10px}.val.inc{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--sage)}
+.vtot{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding:14px 4px 0;margin-top:10px;font:600 16px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}.vtot s{font-size:22px}.vtot.you{border:0;padding-top:4px;margin-top:0;color:var(--ink)}.vtot.you b{font:italic 500 44px var(--serif);text-transform:none}
+.vnote{font-size:12.5px;color:var(--soft);text-align:center;margin:6px 0 0}
+.sticky .tot s{font:500 15px var(--sans);color:var(--soft);margin-right:6px}
 .vid{position:relative;padding:0;border:0;background:none}
 .vid video{width:100%;display:block;aspect-ratio:9/14;object-fit:cover;border:1px solid var(--line);padding:10px;background:#fff}
 .ov{position:absolute;left:0;right:0;bottom:12%;text-align:center;color:#fff;font:italic 600 clamp(24px,3.2vw,34px)/1.2 var(--serif);text-shadow:0 2px 12px rgba(0,0,0,.6);margin:0}
@@ -103,7 +109,7 @@ mark{background:linear-gradient(transparent 55%,#e5d5bf 55%);color:inherit;font-
 .chap{max-width:760px;margin:34px auto 0;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:24px 28px}
 .ch{margin:0;padding-left:0;list-style:none;columns:2 260px;column-gap:34px}
 .ch li{padding:6px 0;break-inside:avoid;font-size:17px}
-.item{display:grid;grid-template-columns:70px 1fr;gap:16px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.item{display:grid;grid-template-columns:70px 1fr auto;gap:16px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
 .item img{width:70px;box-shadow:0 6px 14px -8px rgba(0,0,0,.5)}
 .badge{width:70px;height:70px;border-radius:50%;background:var(--sage);color:#fff;display:grid;place-items:center;font:600 22px var(--serif)}
 .order{background:var(--white);color:var(--ink);border-radius:14px;padding:24px;text-align:left;margin-top:14px}
@@ -162,13 +168,13 @@ mark{background:linear-gradient(transparent 55%,#e5d5bf 55%);color:inherit;font-
 </head>
 <body>
 
-<div class="bar">★ <span>INSTANT DOWNLOAD</span> + 100% RESALE RIGHTS + 4 FREE BONUSES ★</div>
+<div class="bar">GET <s>$121</s> TOTAL VALUE FOR <span>$37</span> · 6 BONUSES INCLUDED</div>
 
 <section class="hero">
   <div class="wrap">
     <h1>Build a faceless income from your phone, <span class="green">even if you're starting from zero.</span></h1>
     <p class="sub">The step-by-step guide I'm following to replace my 9-5. Made for tired beginners.</p>
-    <div class="hm"><img src="img/mockup.jpg" alt="The Faceless Income Blueprint on a tablet and two phones" width="1400" height="1000"><span class="burst"><span>$37</span></span></div>
+    <div class="hm"><img src="img/mockup.jpg" alt="The Faceless Income Blueprint on a tablet and two phones" width="1400" height="1000"><span class="burst"><span><s>$121</s>$37</span></span></div>
     <p class="once1">ONE TIME PAYMENT <i>•</i> INSTANT DOWNLOAD <i>•</i> LIFETIME ACCESS</p>
     <a class="hproof" href="#proof"><img src="img/first-sale.jpg" alt=""><span><b>Day 8 of my new page: my first sale</b>From 0 to 104 followers in 8 days ↓</span></a>
     <div>
@@ -176,12 +182,14 @@ mark{background:linear-gradient(transparent 55%,#e5d5bf 55%);color:inherit;font-
         <p><b>The Faceless Income Blueprint</b> is my beginner-friendly, step-by-step PDF guide that shows you how to build a faceless Instagram page and turn it into a way to earn from your phone by selling a digital product, even if you have zero followers, no experience and no idea where to start.</p>
         <p><b>And the best part?</b> You don't have to create your own product to get started.</p>
         <p>This guide comes with <b>100% resell rights</b>, which means you can rebrand it and sell it as your own!</p>
-        <p style="margin-bottom:6px">🎁 <b>Plus 4 free bonuses:</b></p>
+        <p style="margin-bottom:6px">🎁 <b>Plus 6 bonuses, included:</b></p>
         <div class="bl">
           <div><img src="img/bonus-carousels.jpg" alt="" loading="lazy"><p><b>30 Ready-to-Post Carousels</b><span>Editable in Canva, so you never wonder what to post</span></p></div>
           <div><img src="img/bonus-kit.jpg" alt="" loading="lazy"><p><b>Profile Starter Kit</b><span>Bio formulas, highlight scripts + my real Day 1–8 lessons</span></p></div>
           <div><img src="img/bonus-plan.jpg" alt="" loading="lazy"><p><b>30-Day Posting Plan</b><span>What to post every day for your first month</span></p></div>
           <div><img src="img/bonus-canva.jpg" alt="" loading="lazy"><p><b>Editable Canva Version</b><span>Rebrand the guide with your name in minutes</span></p></div>
+          <div><img src="img/bonus-hook.jpg" alt="" loading="lazy"><p><b>The Hook Pack</b><span>30 ready-to-post reel hooks + captions</span></p></div>
+          <div><img src="img/bonus-story.jpg" alt="" loading="lazy"><p><b>The Story Pack</b><span>30 story sequences that turn viewers into buyers</span></p></div>
         </div>
         <a class="btn" href="#buy" data-buy>Yes! I want the Blueprint · $37</a>
         <p class="once">ONE TIME PAYMENT.<br>INSTANT DOWNLOAD. LIFETIME ACCESS.</p>
@@ -308,15 +316,18 @@ mark{background:linear-gradient(transparent 55%,#e5d5bf 55%);color:inherit;font-
     <p class="center narrow">You can close this page and keep wishing there was another way to pay the bills… <b>or you can start today with a clear, step-by-step path.</b> A year from now, you’ll wish you started today.</p>
     <div class="get">
       <h3>Here's what you get:</h3>
-      <div class="item"><img src="img/cover.jpg" alt="The Faceless Income Blueprint cover" width="600" height="777" loading="lazy"><div><b>The Faceless Income Blueprint</b><br>11 step-by-step chapters, instant PDF download</div></div>
-      <div class="item"><span class="badge">100%</span><div><b>Full resell rights</b><br>Rebrand it with your own name and cover and keep 100% of every sale</div></div>
-      <div class="item"><img src="img/bonus-carousels.jpg" alt="" loading="lazy"><div><b>BONUS: 30 Ready-to-Post Carousels</b><br>Editable Canva carousels with hooks and comment-keyword CTAs, so you never stare at a blank screen. Only available with the Blueprint.</div></div>
-      <div class="item"><img src="img/bonus-canva.jpg" alt="" loading="lazy"><div><b>BONUS: Editable Canva version</b><br>Change the name, cover and colours in minutes, so rebranding it to sell takes one evening, not one week</div></div>
-      <div class="item"><img src="img/bonus-kit.jpg" alt="" loading="lazy"><div><b>BONUS: Profile Starter Kit</b><br>Username and bio formulas, faceless photo ideas, colour palettes, highlight scripts and the real lessons from my first 8 days</div></div>
-      <div class="item"><img src="img/bonus-plan.jpg" alt="" loading="lazy"><div><b>BONUS: 30-Day Posting Plan</b><br>What to post every day for your first month, with hooks, daily stories, a Sunday batch routine and a weekly review</div></div>
-      <div class="item"><span class="badge">∞</span><div><b>Lifetime access</b><br>One-time payment, no monthly fees</div></div>
-      <p class="price">All of this for just $37</p>
-      <a class="btn" href="#buy" data-buy>Yes! I'm ready to start · $37</a>
+      <div class="item"><img src="img/cover.jpg" alt="The Faceless Income Blueprint cover" width="600" height="777" loading="lazy"><div><b>The Faceless Income Blueprint</b><br>11 step-by-step chapters, instant PDF download, with 100% resell rights</div><span class="val">$37</span></div>
+      <div class="item"><img src="img/bonus-kit.jpg" alt="" loading="lazy"><div><b>BONUS: Profile Starter Kit</b><br>Username and bio formulas, faceless photo ideas, highlight scripts and the real lessons from my first week</div><span class="val">$27</span></div>
+      <div class="item"><img src="img/bonus-plan.jpg" alt="" loading="lazy"><div><b>BONUS: 30-Day Posting Plan</b><br>What to post every day for your first month, in about 20 minutes a night</div><span class="val">$27</span></div>
+      <div class="item"><img src="img/bonus-story.jpg" alt="" loading="lazy"><div><b>BONUS: The Story Pack</b><br>30 ready-to-post story sequences. Stories are where followers turn into buyers</div><span class="val">$19</span></div>
+      <div class="item"><img src="img/bonus-hook.jpg" alt="" loading="lazy"><div><b>BONUS: The Hook Pack</b><br>30 ready-to-post reel hooks + captions, so you never wonder how to start a reel</div><span class="val">$11</span></div>
+      <div class="item"><img src="img/bonus-carousels.jpg" alt="" loading="lazy"><div><b>BONUS: 30 Ready-to-Post Carousels</b><br>Editable in Canva, with hooks and calls to action. Only available with the Blueprint</div><span class="val inc">Included</span></div>
+      <div class="item"><img src="img/bonus-canva.jpg" alt="" loading="lazy"><div><b>BONUS: Editable Canva version</b><br>Put your name and cover on the guide in minutes, so it's ready to sell</div><span class="val inc">Included</span></div>
+      <div class="item"><span class="badge">∞</span><div><b>Lifetime access</b><br>One-time payment, no monthly fees</div><span class="val inc">Included</span></div>
+      <div class="vtot"><span>Total value</span><s>$121</s></div>
+      <div class="vtot you"><span>Your price</span><b>$37</b></div>
+      <p class="vnote">Values are what each product sells for on its own in my shop.</p>
+            <a class="btn" href="#buy" data-buy>Yes! I'm ready to start · $37</a>
       <p class="once">ONE TIME PAYMENT. INSTANT DOWNLOAD. LIFETIME ACCESS.</p>
     </div>
   </div>
@@ -375,19 +386,14 @@ mark{background:linear-gradient(transparent 55%,#e5d5bf 55%);color:inherit;font-
     <h2 class="big">Your 9-5 doesn't have to be your only option</h2>
     <p>This is your chance to start building something of your own, from your phone, without showing your face, becoming an influencer or creating a product from scratch.</p>
     <p>✔️ The system? Ready for you to follow, step by step.<br>✔️ The steps? All laid out so you know where to start.<br>✔️ The product to sell? Already created for you.</p>
-    <p>✔️ The content ideas? 30 bonus carousels + a 30-day posting plan.<br>✔️ Your profile? Set up with the Profile Starter Kit.</p>
+    <p>✔️ The content ideas? 30 carousels, 30 reel hooks, 30 story sequences and a 30-day posting plan.<br>✔️ Your profile? Set up with the Profile Starter Kit.</p>
     <div class="ticks"><span>✔ Instant access</span><span>✔ One-time payment</span><span>✔ Lifetime resell rights</span><span>✔ No monthly fees</span></div>
     <p class="disc" style="color:#bbb;margin-top:14px">Please double check that your email is spelled correctly before submitting your order. Results are not guaranteed and depend on your own effort.</p>
     <p style="font-weight:700;margin-top:24px">Get instant access below 👇🏼</p>
     <div class="order">
       <p class="step">STEP 1: YOUR ORDER</p>
-      <div class="row"><img src="img/cover.jpg" alt="" width="600" height="777"><div><b>The Faceless Income Blueprint</b><br><span>+ 100% resale rights · instant download</span></div><b class="amt">$37</b></div>
-      <div class="bump">
-        <p class="rec">RECOMMENDED add-on below will get you set up FASTER</p>
-        <div class="row"><img src="img/story.jpg" alt="" width="600" height="777"><div><b>The Faceless Income Story Pack</b><br><span><b>Stories are where your followers turn into buyers 💸</b> Your story viewers are your warmest audience, the people closest to buying, which makes stories your highest-converting content. Get 30 ready-to-post story sequences built to turn viewers into buyers.</span></div><b class="amt"><s>$19</s> $11.02</b></div>
-        <p class="tiny">Tick "Add to cart" on the next step to add it. This price is only offered with this order.</p>
-      </div>
-      <a class="btn" href="https://payhip.com/buy?link=5xv03" data-buy>Yes! Go to step #2 →</a>
+      <div class="row"><img src="img/cover.jpg" alt="" width="600" height="777"><div><b>The Faceless Income Blueprint</b><br><span>+ 100% resale rights + 6 bonuses · instant download</span></div><b class="amt"><s>$121</s> $37</b></div>
+      <a class="btn" href="https://payhip.com/buy?link=5xv03" data-buy>Yes! Get instant access · $37 →</a>
       <p class="tiny">🔒 Secure checkout by Payhip</p>
     </div>
     <div class="ps">
@@ -404,7 +410,7 @@ mark{background:linear-gradient(transparent 55%,#e5d5bf 55%);color:inherit;font-
   <p>© 2026 Ava | Faceless Digital Income · <a href="https://www.instagram.com/thefacelessincomeblueprint/">@thefacelessincomeblueprint</a></p>
 </footer>
 
-<div class="sticky on" id="sticky"><div class="tot">Amount total<b>$37</b></div><a class="btn" href="https://payhip.com/buy?link=5xv03" data-buy>Get instant access →</a></div>
+<div class="sticky on" id="sticky"><div class="tot">Amount total<b><s>$121</s> $37</b></div><a class="btn" href="https://payhip.com/buy?link=5xv03" data-buy>Get instant access →</a></div>
 
 <script>
 var BUY="https://payhip.com/buy?link=5xv03";
