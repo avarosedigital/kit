@@ -87,8 +87,8 @@ footer a{color:var(--soft)}
 .sticky .btn{margin:0;padding:15px 26px;font-size:16px;box-shadow:none}
 @media(max-width:600px){body{font-size:17px}section{padding:48px 0}.script{font-size:58px}}
 .hm{position:relative;max-width:560px;margin:22px auto 8px}.hm img{width:100%;height:auto;display:block;border-radius:14px}
-.burst{position:absolute;right:-6px;top:-14px;width:104px;height:104px;background:linear-gradient(160deg,#dcb57c,#b8864a);clip-path:polygon(50% 0,61% 12%,75% 6%,79% 21%,94% 21%,90% 36%,100% 47%,90% 58%,95% 73%,80% 76%,76% 92%,61% 87%,50% 100%,39% 87%,24% 92%,20% 76%,5% 73%,10% 58%,0 47%,10% 36%,6% 21%,21% 21%,25% 6%,39% 12%);display:flex;align-items:center;justify-content:center;filter:drop-shadow(0 6px 10px rgba(0,0,0,.25))}.burst span{font:italic 500 38px var(--serif);color:#fff}
-.once1{text-align:center;font:600 12.5px/1.6 var(--sans);letter-spacing:.12em;color:var(--ink);margin:14px 0 16px}.once1 i{font-style:normal;color:var(--gold);margin:0 4px}
+.burst{position:absolute;left:63%;top:-3%;width:31%;aspect-ratio:1;background:linear-gradient(160deg,#dcb57c,#b8864a);clip-path:polygon(50% 0,61% 12%,75% 6%,79% 21%,94% 21%,90% 36%,100% 47%,90% 58%,95% 73%,80% 76%,76% 92%,61% 87%,50% 100%,39% 87%,24% 92%,20% 76%,5% 73%,10% 58%,0 47%,10% 36%,6% 21%,21% 21%,25% 6%,39% 12%);display:flex;align-items:center;justify-content:center;filter:drop-shadow(0 6px 10px rgba(0,0,0,.25))}.burst span{font:italic 500 38px var(--serif);color:#fff}
+.once1{text-align:center;white-space:nowrap;font:600 clamp(8.5px,2.45vw,13px)/1.6 var(--sans);letter-spacing:.02em;color:var(--ink);margin:14px 0 16px}.once1 i{font-style:normal;color:var(--gold);margin:0 4px}
 .hproof{display:flex;gap:12px;align-items:center;max-width:460px;margin:0 auto 22px;background:#fffdf8;border:1px solid var(--line);border-radius:14px;padding:10px 14px;text-decoration:none;color:var(--ink);box-shadow:0 8px 20px -14px rgba(59,42,34,.5)}.hproof img{width:120px;height:39px;object-fit:cover;object-position:center;border-radius:6px;border:1px solid var(--line)}.hproof span{font-size:13.5px;color:var(--soft);line-height:1.35}.hproof b{display:block;color:var(--ink);font-size:15px}
 .sticky{background:#fffdf8;border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.25);justify-content:space-between;align-items:center;gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom))}.sticky .tot{font:500 13px var(--sans);color:var(--soft);line-height:1.1}.sticky .tot b{display:block;font:600 24px var(--sans);color:var(--ink)}.sticky .btn{letter-spacing:.03em;text-transform:none;font-size:16px;padding:14px 24px}
 @media(min-width:700px){.sticky{justify-content:center;gap:40px}}
@@ -99,6 +99,8 @@ body{padding-bottom:84px}
 .vtot{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding:14px 4px 0;margin-top:10px;font:600 16px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}.vtot s{font-size:22px}.vtot.you{border:0;padding-top:4px;margin-top:0;color:var(--ink)}.vtot.you b{font:italic 500 44px var(--serif);text-transform:none}
 .vnote{font-size:12.5px;color:var(--soft);text-align:center;margin:6px 0 0}
 .sticky .tot s{font:500 15px var(--sans);color:var(--soft);margin-right:6px}
+.sale{margin:34px auto 0;max-width:620px;background:#fffdf8;border:1px solid var(--line);border-radius:16px;padding:22px 16px 16px;text-align:center}.sale h2{margin:8px 0 14px}.sale img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);display:block}.sale .cap{font-weight:600;margin:12px 0 4px}
+.hero .trust{margin-top:0}
 .vid{position:relative;padding:0;border:0;background:none}
 .vid video{width:100%;display:block;aspect-ratio:9/14;object-fit:cover;border:1px solid var(--line);padding:10px;background:#fff}
 .ov{position:absolute;left:0;right:0;bottom:12%;text-align:center;color:#fff;font:italic 600 clamp(24px,3.2vw,34px)/1.2 var(--serif);text-shadow:0 2px 12px rgba(0,0,0,.6);margin:0}
@@ -173,44 +175,33 @@ mark{background:linear-gradient(transparent 55%,#e5d5bf 55%);color:inherit;font-
 <section class="hero">
   <div class="wrap">
     <h1>Build a faceless income from your phone, <span class="green">even if you're starting from zero.</span></h1>
-    <p class="sub">The step-by-step guide I'm following to replace my 9-5. Made for tired beginners.</p>
+    <p class="sub">The step-by-step guide I'm following to replace my 9-5, with resell rights, so you have a product to sell from day one.</p>
     <div class="hm"><img src="img/mockup.jpg" alt="The Faceless Income Blueprint on a tablet and two phones" width="1400" height="1000"><span class="burst"><span><s>$121</s>$37</span></span></div>
     <p class="once1">ONE TIME PAYMENT <i>•</i> INSTANT DOWNLOAD <i>•</i> LIFETIME ACCESS</p>
-    <a class="hproof" href="#proof"><img src="img/first-sale.jpg" alt=""><span><b>Day 8 of my new page: my first sale</b>From 0 to 104 followers in 8 days ↓</span></a>
-    <div>
-      <div class="card">
-        <p><b>The Faceless Income Blueprint</b> is my beginner-friendly, step-by-step PDF guide that shows you how to build a faceless Instagram page and turn it into a way to earn from your phone by selling a digital product, even if you have zero followers, no experience and no idea where to start.</p>
-        <p><b>And the best part?</b> You don't have to create your own product to get started.</p>
-        <p>This guide comes with <b>100% resell rights</b>, which means you can rebrand it and sell it as your own!</p>
-        <p style="margin-bottom:6px">🎁 <b>Plus 6 bonuses, included:</b></p>
-        <div class="bl">
-          <div><img src="img/bonus-carousels.jpg" alt="" loading="lazy"><p><b>30 Ready-to-Post Carousels</b><span>Editable in Canva, so you never wonder what to post</span></p></div>
-          <div><img src="img/bonus-kit.jpg" alt="" loading="lazy"><p><b>Profile Starter Kit</b><span>Bio formulas, highlight scripts + my real Day 1–8 lessons</span></p></div>
-          <div><img src="img/bonus-plan.jpg" alt="" loading="lazy"><p><b>30-Day Posting Plan</b><span>What to post every day for your first month</span></p></div>
-          <div><img src="img/bonus-canva.jpg" alt="" loading="lazy"><p><b>Editable Canva Version</b><span>Rebrand the guide with your name in minutes</span></p></div>
-          <div><img src="img/bonus-hook.jpg" alt="" loading="lazy"><p><b>The Hook Pack</b><span>30 ready-to-post reel hooks + captions</span></p></div>
-          <div><img src="img/bonus-story.jpg" alt="" loading="lazy"><p><b>The Story Pack</b><span>30 story sequences that turn viewers into buyers</span></p></div>
-        </div>
-        <a class="btn" href="#buy" data-buy>Yes! I want the Blueprint · $37</a>
-        <p class="once">ONE TIME PAYMENT.<br>INSTANT DOWNLOAD. LIFETIME ACCESS.</p>
-        <p class="trust">🔒 Secure checkout · 📱 Works on any phone · ✉️ Sent straight to your email</p>
-      </div>
+    <a class="btn" href="#buy" data-buy>Get instant access · $37</a>
+    <p class="trust">🔒 Secure checkout · 📱 Works on any phone · ✉️ Sent straight to your email</p>
+    <div class="sale" id="proof">
+      <p class="eyebrow">Real numbers, not borrowed screenshots</p>
+      <h2 class="big">Day 8 of my new page: <span class="green">my first sale 🥹</span></h2>
+      <img src="img/first-sale.jpg" alt="My Payhip dashboard showing $48.02 in sales, 1 customer and 2 orders" width="1015" height="680">
+      <p class="cap">One customer, $48.02, on a brand new page with 104 followers.</p>
+      <p class="disc center">My own store dashboard. Gross sales, not profit, and not a promise of what you'll make. Results vary.</p>
     </div>
   </div>
 </section>
-
-<section class="white" style="padding:52px 0">
-  <div class="wrap">
-    <p class="eyebrow" id="proof">Real numbers, not borrowed screenshots</p>
-    <h2 class="big">Day 8 of my new page: <span class="green">my first sale 🥹</span></h2>
-    <div class="proof"><img src="img/first-sale.jpg" alt="My Payhip dashboard showing $48.02 in sales, 1 customer and 2 orders" width="1015" height="680" loading="lazy">
-      <p class="cap">One customer, $48.02, on a brand new page with 104 followers</p>
-      <img src="img/profile-73.jpg" alt="My Instagram profile on Day 7 showing 73 followers" width="1170" height="382" loading="lazy" style="margin-bottom:10px"><img src="img/profile-104.jpg" alt="My Instagram profile on Day 8 showing 104 followers" width="1170" height="382" loading="lazy">
-      <p class="cap">Day 7: 73 followers. Day 8: 104. No face, no ads, just the steps in this guide.</p></div>
-    <p class="disc center" style="margin-top:12px">My own store dashboard and profile. Gross sales, not profit, and not a promise of what you'll make. Results vary.</p>
+<section class="relate">
+  <div class="wrap narrow">
+    <h2 class="big center">Be honest… <span class="green">does this sound like you?</span></h2>
+    <ul class="pains">
+      <li>You get that <b>Sunday night feeling</b> every single week</li>
+      <li>You get home from work <b>too tired</b> for a side hustle that needs hours every night</li>
+      <li>You've thought about making money online, but <b>you don't want to be on camera</b> or share your life</li>
+      <li>You've <b>tried things before</b> (posting, selling, that "opportunity" a friend sent you) and they went nowhere</li>
+    </ul>
+    <p class="shift">If you nodded at even one of these, <mark>it's not because you're lazy or "not the type".</mark> You just haven't had a simple system built for someone with a full-time job and zero followers.</p>
+    <p class="center"><b>That's exactly what this is.</b></p>
   </div>
 </section>
-
 <section class="dark">
   <div class="wrap">
     <h2 class="big">Curious what you're <span class="green">actually getting?</span></h2>
@@ -221,34 +212,6 @@ mark{background:linear-gradient(transparent 55%,#e5d5bf 55%);color:inherit;font-
     <div class="center"><a class="btn" href="#buy" data-buy>Get instant access · $37</a></div>
   </div>
 </section>
-
-<section class="relate">
-  <div class="wrap narrow">
-    <h2 class="big center">Be honest… <span class="green">does this sound like you?</span></h2>
-    <ul class="pains">
-      <li>You get that <b>Sunday night feeling</b> every single week</li>
-      <li>Your paycheck is <b>gone before the next one lands</b>, no matter how careful you are</li>
-      <li>You get home from work <b>too tired</b> for a side hustle that needs hours every night</li>
-      <li>You've thought about making money online, but <b>you don't want to be on camera</b> or share your life</li>
-      <li>You've <b>tried things before</b> (posting, selling, that "opportunity" a friend sent you) and they went nowhere</li>
-      <li>You want more time for <b>you, your family and your life</b>, not just your job</li>
-    </ul>
-    <p class="shift">If you nodded at even one of these, <mark>it's not because you're lazy or "not the type".</mark> You just haven't had a simple system built for someone with a full-time job and zero followers.</p>
-    <p class="center"><b>That's exactly what this is.</b></p>
-    <div class="results">
-      <h3>By this weekend, <span class="green">you could have:</span></h3>
-      <ul>
-        <li>A <b>ready-to-sell digital product</b>, without creating anything from scratch</li>
-        <li>Your <b>whole faceless page set up</b>, step by step, from your phone</li>
-        <li><b>30 ready-to-post carousels</b>, so you never stare at a blank screen</li>
-        <li><b>Full resale rights</b>: sell it as your own, no splitting profits with anyone</li>
-        <li>A clear plan to <b>start working towards replacing your 9-5</b>, without showing your face</li>
-      </ul>
-      <a class="btn" href="#get" data-buy>Get my ready-to-sell guide · $37</a>
-    </div>
-  </div>
-</section>
-
 <section>
   <div class="wrap hey">
     <div class="polaroid"><img src="img/ava2.jpg" alt="Ava walking through the park" width="700" height="805" loading="lazy"></div>
@@ -264,7 +227,6 @@ mark{background:linear-gradient(transparent 55%,#e5d5bf 55%);color:inherit;font-
     </div>
   </div>
 </section>
-
 <section class="white">
   <div class="wrap">
     <h2 class="big">How It Works</h2>
@@ -278,38 +240,6 @@ mark{background:linear-gradient(transparent 55%,#e5d5bf 55%);color:inherit;font-
     <div class="center"><a class="btn" href="#buy" data-buy>Get instant access · $37</a></div>
   </div>
 </section>
-
-<section>
-  <div class="wrap">
-    <h2 class="big">Inside, you'll learn how to:</h2>
-    <ul class="checks">
-      <li>Set up your faceless page the right way from the start</li>
-      <li>Create content that attracts the right people</li>
-      <li>Set up a comment automation that sends your product link for you</li>
-      <li>Launch a storefront that's ready to take orders in under 24 hours</li>
-      <li>Turn simple content into sales</li>
-      <li>Rebrand and resell the guide, with 100% resell rights</li>
-    </ul>
-    <div class="chap">
-      <h3>11 chapters, step by step:</h3>
-      <ol class="ch">
-      <li><b>Chapter 1:</b> Welcome</li>
-      <li><b>Chapter 2:</b> How This Business Model Works</li>
-      <li><b>Chapter 3:</b> Choosing Your Niche</li>
-      <li><b>Chapter 4:</b> Setting Up Your Instagram</li>
-      <li><b>Chapter 5:</b> Training the Algorithm From Day One</li>
-      <li><b>Chapter 6:</b> Creating Content That Converts</li>
-      <li><b>Chapter 7:</b> Creating Your First Reel</li>
-      <li><b>Chapter 8:</b> How You Actually Make Money</li>
-      <li><b>Chapter 9:</b> How to Sell Any Digital Product Organically</li>
-      <li><b>Chapter 10:</b> How to Use Threads to Drive More Traffic</li>
-      <li><b>Chapter 11:</b> How to Resell This PDF</li>
-      </ol>
-    </div>
-    <div class="center"><a class="btn" href="#buy" data-buy>Get instant access · $37</a></div>
-  </div>
-</section>
-
 <section id="get">
   <div class="wrap">
     <h2 class="big">Everything you need to start, <span class="green">in one place</span></h2>
@@ -332,7 +262,6 @@ mark{background:linear-gradient(transparent 55%,#e5d5bf 55%);color:inherit;font-
     </div>
   </div>
 </section>
-
 <section class="white">
   <div class="wrap">
     <h2 class="big">This is for you if:</h2>
@@ -351,28 +280,12 @@ mark{background:linear-gradient(transparent 55%,#e5d5bf 55%);color:inherit;font-
     </ul>
   </div>
 </section>
-
-<section>
-  <div class="wrap">
-    <h2 class="big">I know what you're thinking…</h2>
-    <div class="objs">
-      <div class="obj"><h3>"I don't have time."</h3><p>This was built around a 9-5. You set things up once, then post short 5–7 second reels or simple text posts that you can batch ahead. The comment automation sends your link for you, even while you're at work.</p></div>
-      <div class="obj"><h3>"I'm not techy."</h3><p>If you can post on Instagram, you can do this. Everything happens on your phone and every step is laid out in order, including your store, which you can have ready in under 24 hours.</p></div>
-      <div class="obj"><h3>"I'm not an influencer."</h3><p>You don't need to be. No face, no voice, no dancing, no followers to start. Your content does the work, not your personality.</p></div>
-      <div class="obj"><h3>"I've tried things before."</h3><p>This isn't an MLM, there's no stock to buy, no one to recruit and no monthly fee. It's a one-time $37, and you get a ready-made product with resale rights, so you're not starting from a blank page.</p></div>
-      <div class="obj"><h3>"Does it actually work?"</h3><p>Selling digital products through faceless pages is a real business model, and it's the exact one I'm following. I won't promise you results, because they depend on you. Instead, I'm showing my real progress on Instagram, so you can watch it play out.</p></div>
-    </div>
-    <div class="center"><a class="btn" href="#buy" data-buy>Yes, I want to start · $37</a></div>
-  </div>
-</section>
-
 <section class="white">
   <div class="wrap narrow">
     <h2 class="big">Still wondering if this is for you?</h2>
     <p class="center" style="font-weight:700;margin-bottom:26px">Frequently Asked Questions</p>
     <details><summary>What do resell rights mean?</summary><p>It means once you buy the guide, you're allowed to put your own name and cover on it and sell it as your own product. You keep 100% of every sale, with no royalties and no one to split profits with.</p></details>
     <details><summary>Won't everyone be selling the same product?</summary><p>Your page, your niche, your content and your branding are what make people buy from you. Most buyers find you through your posts, not by comparing products. And the guide also shows you how to sell any digital product, so you can add your own later.</p></details>
-    <details><summary>Why pay when there's free info out there?</summary><p>The free info is scattered, and you still have nothing to sell at the end of it. This puts every step in order and gives you a finished product with resale rights, so you can start tonight instead of researching for another year.</p></details>
     <details><summary>Do I need followers?</summary><p>Nope! You can start from zero, just like I did. The guide shows you how to grow your audience even if you've never posted online before.</p></details>
     <details><summary>How much time do I need?</summary><p>It's designed to fit around a full-time job. Most of the work is the one-time setup. After that it's short, simple posts you can batch ahead, and the automation sends your link when people comment.</p></details>
     <details><summary>Are there any other costs?</summary><p>No monthly fees from me. The tools the guide uses all have free plans: Canva (free account), Instagram and a free comment-automation tool. Your store platform may take a small fee per sale on its free plan.</p></details>
@@ -380,13 +293,10 @@ mark{background:linear-gradient(transparent 55%,#e5d5bf 55%);color:inherit;font-
     <details><summary>What is your refund policy?</summary><p>Because this is a digital product with instant access, refunds aren't offered for change of mind. This doesn't affect your rights under Australian Consumer Law.</p></details>
   </div>
 </section>
-
 <section class="final" id="buy">
   <div class="wrap narrow center">
     <h2 class="big">Your 9-5 doesn't have to be your only option</h2>
     <p>This is your chance to start building something of your own, from your phone, without showing your face, becoming an influencer or creating a product from scratch.</p>
-    <p>✔️ The system? Ready for you to follow, step by step.<br>✔️ The steps? All laid out so you know where to start.<br>✔️ The product to sell? Already created for you.</p>
-    <p>✔️ The content ideas? 30 carousels, 30 reel hooks, 30 story sequences and a 30-day posting plan.<br>✔️ Your profile? Set up with the Profile Starter Kit.</p>
     <div class="ticks"><span>✔ Instant access</span><span>✔ One-time payment</span><span>✔ Lifetime resell rights</span><span>✔ No monthly fees</span></div>
     <p class="disc" style="color:#bbb;margin-top:14px">Please double check that your email is spelled correctly before submitting your order. Results are not guaranteed and depend on your own effort.</p>
     <p style="font-weight:700;margin-top:24px">Get instant access below 👇🏼</p>
@@ -397,9 +307,6 @@ mark{background:linear-gradient(transparent 55%,#e5d5bf 55%);color:inherit;font-
       <p class="tiny">🔒 Secure checkout by Payhip</p>
     </div>
     <div class="ps">
-      <p><b>P.S.</b> If you've read this far, part of you already knows you want more than the 9-5. You don't need followers, a camera or a product idea. You just need a clear place to start, and that's exactly what this is.</p>
-      <p><b>P.P.S.</b> It's a one-time $37 with instant access. Download it tonight, read Chapter 1 on your lunch break tomorrow, and you could have your page set up by the weekend.</p>
-      <a class="btn" href="#buy" data-buy>Yes! I want the Blueprint · $37</a>
       <p style="margin:18px 0 0">Rooting for you,</p>
       <p class="sign">xx Ava</p>
     </div>
