@@ -157,6 +157,7 @@ mark{background:linear-gradient(transparent 55%,#e5d5bf 55%);color:inherit;font-
 .ps{text-align:left;border-top:1px dashed rgba(255,255,255,.3);margin-top:34px;padding-top:22px}
 
 .proof{max-width:720px;margin:0 auto;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:0 10px 26px -14px rgba(0,0,0,.3)}
+.review{max-width:420px;margin:26px auto 0;text-align:center}.review img{display:block;width:100%;height:auto;border-radius:18px;background:#fff;box-shadow:0 10px 26px -14px rgba(0,0,0,.3);margin:8px 0 6px}
 .proof img{border-radius:8px;border:1px solid var(--line)}
 .cap{font-family:var(--sub);font-style:italic;font-weight:400;font-size:17px;color:var(--ink);text-align:center;margin:14px 0 4px}
 .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:620px;margin:22px auto 6px;text-align:center}
@@ -180,6 +181,8 @@ p,li,summary,h1,h2,h3{text-wrap:pretty}h1,h2,h3,.hero .sub,.cap,.shift{text-wrap
 .burst span,.vtot.you b,.amt,.amt b,.price,.pricetag{font-family:var(--sans)!important;font-weight:700!important;letter-spacing:-.01em}
 .burst span{font-size:28px!important;color:#fff;text-shadow:0 1px 2px rgba(80,50,15,.35)}.burst s{font-weight:500!important;font-size:13px!important}
 .vtot.you b{font-size:30px!important}.amt{font-size:18px!important}.amt s{font-weight:500!important;font-size:14px!important}
+.dfy{list-style:none;padding:0;margin:14px auto 0;max-width:520px}.dfy li{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 10px;font-size:16px;line-height:1.5}.dfy b{color:var(--ink)}
+.step p b{color:var(--ink)}.step p{margin:0}.step{align-items:center}
 /* readable: no italics or script */
 h1,h2,h3,.green,.cap,.shift,.disc,.obj h3,.week b,.nums b,.burst span,.amt,.pricetag,.ov,.vtot.you b,.hero .sub b,.story .em,.sale h2,.price,em,i{font-style:normal!important}
 [style*="italic"]{font-style:normal!important}
@@ -198,7 +201,7 @@ h1,h2,h3{font-weight:400;letter-spacing:0}
     <p class="sub">The step-by-step guide I’m following to replace my 9-5, with resell rights, so you have a product to sell from day one.</p>
     <div class="hm"><img src="img/mockup.jpg" alt="The Faceless Income Blueprint on a tablet and two phones" width="1400" height="1000"><span class="burst"><span><s>$121</s>$37</span></span></div>
     <p class="once1">ONE TIME PAYMENT <i>•</i> INSTANT DOWNLOAD <i>•</i> LIFETIME ACCESS</p>
-    <a class="btn" href="#buy" data-buy>Get instant access · $37</a>
+    <a class="btn" href="#buy" data-buy>Get my ready-to-sell guide · $37</a>
     <p class="guar">🛡️ <b>7-day money-back guarantee</b> + 30 days of 1:1 direct email help if you get stuck</p>
     <p class="trust">🔒 Secure checkout · 📱 Works on any phone · ✉️ Sent straight to your email</p>
     <div class="sale" id="proof">
@@ -207,6 +210,11 @@ h1,h2,h3{font-weight:400;letter-spacing:0}
       <img src="img/first-sale.jpg" alt="My Payhip dashboard showing $48.02 in sales, 1 customer and 2 orders" width="1015" height="680">
       <p class="cap">One customer, $48.02, on a brand new page with 104 followers.</p>
       <p class="disc center">My own store dashboard. Gross sales, not profit, and not a promise of what you’ll make. Results vary.</p>
+      <div class="review">
+        <p class="eyebrow">A message from my first buyer</p>
+        <img src="img/review-1.jpg" alt="Message from a buyer: Wow, thank you Ava!! It’s been 24 hours and I’ve already had more engagement and more people visiting my page just by following the steps you outlined in your course!" width="842" height="441">
+        <p class="disc center">Shared with permission. Results vary.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -220,7 +228,8 @@ h1,h2,h3{font-weight:400;letter-spacing:0}
       <li>You’ve <b>tried things before</b> (posting, selling, that “opportunity” a friend sent you) and they went nowhere</li>
     </ul>
     <p class="shift">If you nodded at even one of these, <mark>it’s not because you’re lazy or “not the type”.</mark> You just haven’t had a simple system built for someone with a full-time job and zero followers.</p>
-    <p class="center"><b>That’s exactly what this is.</b></p>
+    <p class="center"><b>So I’ve done the hardest part for you.</b></p>
+    <ul class="dfy"><li><b>The product is made.</b> Put your name on it and it’s ready to sell.</li><li><b>The content ideas are included.</b> Hooks, carousels, stories and a 30-day plan.</li><li><b>The steps are laid out.</b> In order, from your phone, about 20 minutes a night.</li></ul>
   </div>
 </section>
 <section class="dark">
@@ -252,11 +261,9 @@ h1,h2,h3{font-weight:400;letter-spacing:0}
   <div class="wrap">
     <h2 class="big">How It Works</h2>
     <div class="steps">
-      <div class="step"><b class="n">Step 1</b><p>Grab The Faceless Income Blueprint and learn how to sell digital products through a faceless page, in any niche.</p></div>
-      <div class="step"><b class="n">Step 2</b><p>Follow the step-by-step guidance to set up your online store and faceless page the right way, so your content attracts the right people from day 1.</p></div>
-      <div class="step"><b class="n">Step 3</b><p>Set up a simple automation that sends your product link when people comment, so you can share your offer without being online 24/7.</p></div>
-      <div class="step"><b class="n">Step 4</b><p>Post short 5–7 second reels or text posts that bring free traffic to your link. No need to show your face.</p></div>
-      <div class="step"><b class="n">Step 5</b><p>Start selling! Once everything is set up, your content keeps working in the background, helping you reach new people even when you’re not online.</p></div>
+      <div class="step"><b class="n">Step 1</b><p><b>Grab your ready-to-sell guide.</b> Instant download, with 100% resell rights.</p></div>
+      <div class="step"><b class="n">Step 2</b><p><b>Put your name on it in Canva.</b> Change the name and cover in minutes, then list it on a free store.</p></div>
+      <div class="step"><b class="n">Step 3</b><p><b>Share it with faceless posts.</b> Follow the included plan, hooks and story ideas. No camera, no dancing.</p></div>
     </div>
     <div class="center"><a class="btn" href="#buy" data-buy>Get instant access · $37</a></div>
   </div>
@@ -310,7 +317,8 @@ h1,h2,h3{font-weight:400;letter-spacing:0}
     <details><summary>Do I need followers?</summary><p>Nope! You can start from zero, just like I did. The guide shows you how to grow your audience even if you’ve never posted online before.</p></details>
     <details><summary>How much time do I need?</summary><p>It’s designed to fit around a full-time job. Most of the work is the one-time setup. After that it’s short, simple posts you can batch ahead, and the automation sends your link when people comment.</p></details>
     <details><summary>Are there any other costs?</summary><p>No monthly fees from me, and you can start on free tools. For my store I use Payhip: its free plan has no monthly cost and takes 5% of each sale, plus the usual card or PayPal fees. Canva and Instagram are free to use, and so is a basic comment-automation tool. The store screenshots in the guide show a different, paid store builder, but you don’t need it to start.</p></details>
-    <details><summary>How do I get access?</summary><p>Instantly. Right after checkout everything is delivered to your email, so please double check it’s spelled correctly.</p></details>
+    <details><summary>I’ve bought courses before that didn’t work.</summary><p>Me too. I’ve done so many digital marketing courses, and I’m sick of people promising results just to make a sale. So I won’t promise you results. I’ll show you mine, real numbers and all, and if it’s not right for you, the 7-day money-back guarantee has you covered.</p></details>
+    <details><summary>Can I actually do this? I’m a total beginner.</summary><p>Yes. It’s written for complete beginners, in order, one step at a time, and everything happens on your phone. If you get stuck, you have 30 days of 1:1 direct email help.</p></details>
     <details><summary>What if it’s not for me? And can I get help?</summary><p><b>7-day money-back guarantee:</b> if the Blueprint isn’t right for you, message me through <a href="https://payhip.com/u17953432245191429579487/contact">my store’s contact page</a> within 7 days of buying and I’ll refund you in full.</p><p><b>30 days of 1:1 direct email help if you get stuck:</b> for 30 days after you buy, send me your questions through the same page, like “is this a good niche?” or “does my bio make sense?”, and I’ll reply personally, usually within 1–2 days.</p></details>
   </div>
 </section>
